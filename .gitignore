@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build / cache
+.dist/
+dist/
+*.tsbuildinfo
+.cache/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local plugin/runtime data
+data.json
+*.log
+
+# Keep Obsidian plugin release files committed
+!main.js
+!manifest.json
+!styles.css
