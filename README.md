@@ -6,6 +6,20 @@ Token Tracker reads Claude Code session logs from `~/.claude/projects/`, extract
 
 It was built as a practical local-first tool in Claude Code: no hosted analytics, no external dashboard, no sending your usage data anywhere else.
 
+## Screenshots
+
+### Token usage inside the Obsidian workspace
+
+![Token Tracker inside Obsidian](docs/images/01-obsidian-overview.png)
+
+### Daily summary, 7-day trend, and model cost breakdown
+
+![Token Tracker dashboard summary](docs/images/02-dashboard-summary.png)
+
+### Recent Claude Code usage records
+
+![Recent token usage records](docs/images/03-recent-usage.png)
+
 ## What it does
 
 - Scans Claude Code JSONL session logs from `~/.claude/projects/`
